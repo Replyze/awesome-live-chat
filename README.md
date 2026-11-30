@@ -110,6 +110,7 @@ AI agents that answer customers, and tools to build them.
 - [Chatbase](https://www.chatbase.co/) - AI agents for customer service, sales and product guidance across channels.
 - [Chatwoot Captain](https://www.chatwoot.com/captain) - AI agent and copilot in Chatwoot that answers from your help center, drafts replies and hands off to your team.
 - [Decagon](https://decagon.ai/) - Platform to build, improve and scale customer-facing AI agents.
+- [DocsAlot](https://docsalot.dev/) - AI assistant that answers customer questions using product documentation and knowledge base content.
 - [DocsGPT](https://github.com/arc53/DocsGPT) - Open-source (MIT) AI assistant that answers from your documents, with a website chat widget and a Chatwoot integration.
 - [Fin](https://fin.ai/) - AI customer agent from Intercom.
 - [Forethought](https://forethought.ai/) - AI agents that resolve customer issues for support teams.
