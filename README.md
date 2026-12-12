@@ -115,6 +115,7 @@ AI agents that answer customers, and tools to build them.
 - [Forethought](https://forethought.ai/) - AI agents that resolve customer issues for support teams.
 - [Gorgias AI Agent](https://www.gorgias.com/ai-agent) - AI agent for ecommerce support and sales, built on Gorgias.
 - [HubSpot AI Customer Agent](https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent) - AI agent in HubSpot that handles routine questions and hands off to your team with context.
+- [LeadPulse](https://leadpulse.chat) - AI chat assistant for contractor websites that answers visitor questions, books estimates and captures leads.
 - [Lyro](https://www.tidio.com/ai-agent/) - AI agent from Tidio that answers customer questions from your support content.
 - [Replyze](https://replyze.chat/features?utm_source=github&utm_medium=referral&utm_campaign=awesome-live-chat) - AI agent that answers from your own help articles and hands the conversation to your team when needed.
 - [Sierra](https://sierra.ai/) - Conversational AI agents that businesses use for customer experience.
