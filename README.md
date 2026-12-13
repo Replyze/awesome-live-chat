@@ -113,6 +113,7 @@ AI agents that answer customers, and tools to build them.
 - [DocsGPT](https://github.com/arc53/DocsGPT) - Open-source (MIT) AI assistant that answers from your documents, with a website chat widget and a Chatwoot integration.
 - [Fin](https://fin.ai/) - AI customer agent from Intercom.
 - [Forethought](https://forethought.ai/) - AI agents that resolve customer issues for support teams.
+- [GetFoxChat](https://getfoxchat.com/) - AI chat widget for business websites that answers visitors from the site's own pages and points to the button or link they need.
 - [Gorgias AI Agent](https://www.gorgias.com/ai-agent) - AI agent for ecommerce support and sales, built on Gorgias.
 - [HubSpot AI Customer Agent](https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent) - AI agent in HubSpot that handles routine questions and hands off to your team with context.
 - [Lyro](https://www.tidio.com/ai-agent/) - AI agent from Tidio that answers customer questions from your support content.
