@@ -114,6 +114,7 @@ AI agents that answer customers, and tools to build them.
 - [Fin](https://fin.ai/) - AI customer agent from Intercom.
 - [Forethought](https://forethought.ai/) - AI agents that resolve customer issues for support teams.
 - [Gorgias AI Agent](https://www.gorgias.com/ai-agent) - AI agent for ecommerce support and sales, built on Gorgias.
+- [HelpWell](https://github.com/ChainAI-Org/helpwell) - Open-source (AGPL-3.0) AI support agent, chat widget and help center for JavaScript apps that answers from your docs with citations.
 - [HubSpot AI Customer Agent](https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent) - AI agent in HubSpot that handles routine questions and hands off to your team with context.
 - [Lyro](https://www.tidio.com/ai-agent/) - AI agent from Tidio that answers customer questions from your support content.
 - [Replyze](https://replyze.chat/features?utm_source=github&utm_medium=referral&utm_campaign=awesome-live-chat) - AI agent that answers from your own help articles and hands the conversation to your team when needed.
