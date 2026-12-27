@@ -120,6 +120,7 @@ AI agents that answer customers, and tools to build them.
 - [Sierra](https://sierra.ai/) - Conversational AI agents that businesses use for customer experience.
 - [Typebot](https://github.com/baptisteArno/typebot.io) - Visual chatbot builder you can self-host, with embeds for websites and WhatsApp, under a Fair Source license.
 - [Voiceflow](https://www.voiceflow.com/) - Platform to build chat and voice AI agents for customer support.
+- [YourGPT](https://yourgpt.ai/ai-agent) - No-code platform for building AI agents that answer customers on websites, messaging apps, email and phone, with handover to a person.
 - [Zendesk AI agents](https://www.zendesk.com/service/ai/ai-agents/) - AI agents in Zendesk that resolve requests and automate workflows across connected systems.
 
 ## Chat widgets and SDKs
