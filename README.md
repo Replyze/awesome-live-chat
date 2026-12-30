@@ -90,6 +90,7 @@ Software as a service: the vendor runs it for you.
 - [Olark](https://www.olark.com/) - Website chat with an AI agent that answers and qualifies visitors and brings in a person when needed.
 - [Plain](https://www.plain.com/) - AI support platform for B2B teams that can be configured with no code or with code.
 - [Pylon](https://www.usepylon.com/) - B2B support platform where people and AI agents work on customer issues together.
+- [QuatroChat](https://quatrochat.com/) - AI chatbot and live chat for websites and online shops that answers from the site's pages, FAQs and documents, recommends products from a Google Shopping feed and hands conversations to a shared team inbox.
 - [Re:amaze](https://www.reamaze.com/) - Customer service and AI agent platform for online businesses, with chat, social, SMS, FAQ and email.
 - [Replyze](https://replyze.chat/?utm_source=github&utm_medium=referral&utm_campaign=awesome-live-chat) - AI agent that answers from your knowledge base, a website chat widget, and one shared inbox for web chat, email, WhatsApp and Telegram.
 - [Respond.io](https://respond.io/) - Conversation platform that brings WhatsApp, TikTok, Instagram and Facebook into a team inbox with AI agents.
